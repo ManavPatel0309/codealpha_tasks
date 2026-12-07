@@ -5,6 +5,9 @@
 
 This task documents a security review and remediation work performed on the FreshBites application. The application source code and supporting security evidence are maintained in the dedicated project repository.
 
+## Consolidated Security Review Report
+[Read the Secure Coding Review Report](./SECURE_CODING_REVIEW_REPORT.md)
+
 ## Project Repository
 [FreshBites_Project – source code](https://github.com/ManavPatel0309/FreshBites_Project)
 
