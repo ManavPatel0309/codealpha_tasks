@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Runtime logs and generated incident data
+*.log
+data/incidents.jsonl
+
+# Temporary files
+*.tmp
+*.bak
